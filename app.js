@@ -160,11 +160,10 @@ console.log(`numero aleatorio ${Math.random()}`);
 
 //12.Use o Math.random para gerar um número inteiro entre 1 e 10 e exiba esse número no console.
 console.log(`numero aleatorio inteiro entre 1 e 10: ${parseInt(Math.random()*10)+1}`);
-*/
+
 //13.Use o Math.random para gerar um número inteiro entre 1 e 1000 e exiba esse número no console.
 console.log(`numero aleatorio inteiro entre 1 e 1000: ${parseInt(Math.random()*1000)+1}`);
-
-
+*/
 //Comentário
 
 alert('Boas Vindas ao meu primeiro Jogo! O Número Secreto!');
@@ -177,6 +176,8 @@ console.log(numeroSecreto);  //Mensagem no Console
 let chute;
 //contador
 let tentativas = 1;
+
+console.log('estou aprendendo sobre alteração');
 
 // formas de msg no console:
 console.log('Valor do chute: ', chute);
