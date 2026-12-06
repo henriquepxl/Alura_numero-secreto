@@ -168,9 +168,9 @@ console.log(`numero aleatorio inteiro entre 1 e 1000: ${parseInt(Math.random()*1
 
 alert('Boas Vindas ao meu primeiro Jogo! O Número Secreto!');
 
-let numeroMaximo = prompt('Vc quer adivinhar com um numero de até quanto??');
+let max = prompt('Vc quer adivinhar com um numero de até quanto??');
 
-let numeroSecreto = parseInt(Math.random()*numeroMaximo+1);
+let numeroSecreto = parseInt(Math.random()*max+1);
 console.log(numeroSecreto);  //Mensagem no Console
 
 let chute;
@@ -186,7 +186,7 @@ console.log('Resultado da comparação:', chute == numeroSecreto);
 
 //Enquanto chute nao for igual ao numero secreto
 while (chute != numeroSecreto){
-    chute = prompt(`Escolha um número entre 1 e ${numeroMaximo}`);
+    chute = prompt(`Escolha um número entre 1 e ${max}`);
 
     if  (numeroSecreto == chute) {
         break;
